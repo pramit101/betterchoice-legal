@@ -4,8 +4,8 @@ Official legal documents and support information for the **BetterChoice** app.
 
 ## Documents
 
-- [Privacy Policy](privacy-policy.pdf)
-- [Terms of Use](terms-of-use.pdf)
+- [Privacy Policy](bc_pp.pdf)
+- [Terms of Use](bc_tc.pdf)
 
 Last updated: [date]
 
@@ -13,7 +13,7 @@ Last updated: [date]
 
 Questions, feedback, bug reports, or requests to access or delete your data:
 
-**Email:** [your support email]
+**Email:** betterchoicefitness@gmail.com
 
 We aim to reply within [3] business days.
 
@@ -23,4 +23,4 @@ You can delete your account and data in the app under **Settings → Delete acco
 
 ## About
 
-BetterChoice is operated by [your full legal name or business name], Australia.
+BetterChoice is operated by Pramit Gautam, Australia.
