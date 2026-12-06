@@ -14,7 +14,7 @@ Last updated: [date]
 
 Questions, feedback, bug reports, or requests to access or delete your data:
 
-**Email:** betterchoicefitness@gmail.com
+**Email:** betterchoicefitness1@gmail.com
 
 We aim to reply within [3] business days.
 
