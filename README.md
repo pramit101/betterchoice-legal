@@ -6,6 +6,7 @@ Official legal documents and support information for the **BetterChoice** app.
 
 - [Privacy Policy](bc_pp.pdf)
 - [Terms of Use](bc_tc.pdf)
+- [Support](support/)
 
 Last updated: [date]
 
